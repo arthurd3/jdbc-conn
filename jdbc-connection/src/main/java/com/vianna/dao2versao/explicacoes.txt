@@ -1,0 +1,4 @@
+Voce pode escolher qual DAO utilizar nesse caso , lembrando:
+
+-> dao2versao contem auto-increment
+-> dao nao contem auto-increment
